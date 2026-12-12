@@ -7,7 +7,7 @@ That is HTML file
 https://github.com/Vivek17049-ux/Calculate-with-vvk-/blob/main/index.html
 
 The aim of this repository is to collect awesome READMEs that developers around the world are using on their own profiles to act as an inspiration for others.
-Video about [GitHub Profile README](https://twitter.com/github/status/1294348292130836482?s=20)
+Video about
 
 Feel free to add your own or someone else's profile README if you find it super awesome! 
 
